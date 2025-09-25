@@ -37,7 +37,6 @@ Install these programs using git.
 
 ```
 git clone git@sc.appdev.proj.coe.ic.gov:JAC-DSXD/package-admin.git
-cd package-admin
 ```
 
 Install/upgrade system modules.
@@ -57,7 +56,7 @@ python -m pip install -r requirements-rabbitmq-lib.txt --target rabbit_lib --tru
 
 
 # RabbitMQ Configuration (optional):
-  * RabbitMQ configuration file is only required if you want to publish the output of package_admin.py into RabbitMQ.
+  * RabbitMQ configuration file is only required if you want to publish the output of package_admin.py to RabbitMQ.
 
 Create RabbitMQ configuration file.  Make the appropriate change to the environment.
   * Make the appropriate changes to connect to a RabbitMQ database.
@@ -77,8 +76,8 @@ Create RabbitMQ configuration file.  Make the appropriate change to the environm
 
 ```
 cp config/rabbitmq.py.TEMPLATE config/rabbitmq.py
-vim config/rabbitmq.py
 chmod 600 config/rabbitmq.py
+vim config/rabbitmq.py
 ```
 
 
